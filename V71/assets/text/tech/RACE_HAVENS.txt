@@ -56,7 +56,7 @@ TECHS: {
 
     ARGFO1: {
         NAME: "Children of Chaos",
-        DESC: "FOCUS | "We will encourage the Argonosh's ."
+        DESC: "FOCUS | "We will embrace the Argonosh's chaotic power. ."
 ---
 [*] ENABLES soldier Fear mechanic (demoralises nearby enemies).
 [?] ONLY affects Argonosh subjects.",

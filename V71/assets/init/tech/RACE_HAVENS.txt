@@ -174,7 +174,7 @@ TECHS: {
         },
         ICON: 32->TECH_RACE->8,
 	},
-	ARGFO2: {    ** Weaponized Abominations **
+	ARGFO2: {    ** Leashed Abominations **
 		COSTS: {
 			CIVIC_GOV: 5,
 		},
