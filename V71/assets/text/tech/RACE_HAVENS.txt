@@ -73,7 +73,7 @@ TECHS: {
 
     ARGSY1: {
         NAME: "An Ancient Alliance",
-        DESC: "SYNERGY FOCUS | "The ancient songs tell of an age where humankind challenged the gods. Through unholy pact, we assaulted the heavens alongside the towering beasts of Aminion. Yet our benefactor was defeated, cast down, and chained within the deep places of the world. Ten-thousand years later, we humans remain: dark crusaders of a confined god. Do you hear Him calling to us, from deep below? Already Aminion sends us His charges, these far-fallen Argonosh, to carry on the forgotten cause. His voice is in our ear, His instructions clear. We must stoke again the fires of war."
+        DESC: "SYNERGY FOCUS | "The ancient songs tell of an age where we, humankind, challenged the gods. Through unholy pact, we assaulted the heavens alongside the towering beasts of Aminion. Yet our benefactor was defeated, cast down, and chained within the deep places of the world. Ten-thousand years later, we humans remain: dark crusaders of a confined god. Do you hear Him calling to us, from deep below? Already Aminion sends us His charges, these far-fallen Argonosh, to carry on the forgotten cause. His voice is in our ear, His instructions clear. We must stoke again the fires of war."
 ---
 [*] ENABLES soldier Fear mechanic (demoralises nearby enemies).
 [!] REQUIRES a Haven Presence of Argonosh, a majority of Human plebeians, and devotion to Aminion.
@@ -81,7 +81,7 @@ TECHS: {
     },
     ARGSY2: {
         NAME: "Unholy Symbiosis",
-        DESC: "SYNERGY FOCUS | "."
+        DESC: "SYNERGY FOCUS | "We Garthimi were created to serve, to be mere pawns of Aminion in a game of war between gods. Now Aminion is gone, and the Garthimi aspire to be *more*. Our sister in abandonment, the spider-godess Shmalor, understands our plight. She, too, seeks a new purpose; a future for Her Argonosh progeny... and She sees that future in us. Bred together by profane magicks, Shmalor can entwine our species with the Argonosh, forming a new creation the likes of which Syx has never seen."
 ---
 [*] ENABLES natural reproduction for Argonosh and Garthimi.
 [!] REQUIRES a Haven Presence of Argonosh, a majority of Garthimi plebeians, and devotion to Shmalor.

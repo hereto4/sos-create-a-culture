@@ -246,7 +246,7 @@ TECHS: {
             PHYSICS_MASS>MUL: 1.1,
             PHYSICS_DEATH_AGE>ADD: 10,
             ROOM__CANNIBAL>MUL: 1.1,
-            CIVIC_OPINION>MUL: 0.9,
+            CIVIC_OPINION>MUL: 0.95,
             ROOM_FARM_ALL>MUL: 0.9,
             RATES_HUNGER>MUL: 1.1,
 		},
