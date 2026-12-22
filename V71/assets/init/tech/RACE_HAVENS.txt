@@ -28,7 +28,7 @@ TECHS: {
 		},
 		BOOST: {
 		    CIVIC_GOV>ADD: 15,
-		    RELIGION_ATHURI_CITY>MUL: 1.02,
+		    CIVIC_ACCIDENT>MUL: 0.98,
 	    },
 	    ICON: 32->TECH_RACE_CANTOR->0,
 	},
@@ -148,7 +148,7 @@ TECHS: {
 		},
 		BOOST: {
 		    CIVIC_GOV>ADD: 15,
-		    RELIGION_SHMALOR_CITY>MUL: 1.02,
+		    CIVIC_MAINTENANCE>MUL: 0.98,
 	    },
 	    ICON: 32->TECH_RACE_ARGONOSH->0,
 	},

@@ -7,7 +7,7 @@ TECHS: {
 
     CANPR1: {
         NAME: "Cantor Remnant",
-        DESC: "HAVEN PRESENCE | "Cantor, the Ancient Giants, ."",
+        DESC: "HAVEN PRESENCE | "Cantor, the Ancient Giants, are the towering creations of Arthuri, master-craftsmen thought long-extinct. Our devotion to the craft-god has brought these ancient legends to our city; their presence has inspired our workers to reach for that which might be just beyond their grasp."",
     },
 
   **--Focuses------------------------------------**
@@ -49,21 +49,21 @@ TECHS: {
 
     ARGPR1: {
         NAME: "Argonosh Remnant",
-        DESC: "HAVEN PRESENCE | "Argonosh, the Chaos Spawn, ."",
+        DESC: "HAVEN PRESENCE | "Argonosh, the Chaos Spawn, are the forsaken progeny of Shmalor, powerful monsters bred for a long-lost war. Our devotion to the spider-godess has brought these ancient abominations to our city; lumbering through our streets with little care for collateral damage, it is clear we must direct their power towards something productive--and soon."",
     },
 
   **--Focuses------------------------------------**
 
     ARGFO1: {
         NAME: "Children of Chaos",
-        DESC: "FOCUS | "We will embrace the Argonosh's chaotic power, unleashing untamed monsters of unholy purpose and pure destruction."
+        DESC: "FOCUS | "We will embrace the Argonosh's chaotic power, unleashing wild monsters of unholy purpose and pure destruction."
 ---
 [*] ENABLES soldier Fear mechanic (demoralises nearby enemies).
 [?] ONLY affects Argonosh subjects.",
     },
     ARGFO2: {
         NAME: "Leashed Abominations",
-        DESC: "FOCUS | "We will make the Argonosh our unwilling servants in war: unclouded by conscience, remorse, or morality, they are the perfect living weapon... so long as they remain under our control."
+        DESC: "FOCUS | "We will leash the Argonosh as our unwilling thralls of war: unclouded by conscience, remorse, or morality, they are the perfect living weapon... so long as they remain under our control."
 ---
 [*] ENABLES soldier Fear mechanic (demoralises nearby enemies).
 [?] ONLY affects Argonosh subjects.",
