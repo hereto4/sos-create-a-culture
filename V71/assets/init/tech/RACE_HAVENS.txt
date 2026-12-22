@@ -52,7 +52,7 @@ TECHS: {
             CIVIC_ACCIDENT>MUL: 0.9,
             ROOM_STOCKPILE>MUL: 0.9,
         },
-        ICON: 32->TECH_RACE->8,
+        ICON: 32->TECH_RACE_CANTOR->8,
 	},
 	CANFO2: {    ** Sculptures of Arthuri **
 		COSTS: {
@@ -87,8 +87,7 @@ TECHS: {
 		},
 		REQUIRES: {
 		    GREATERE: {
-		        POPULATION_CANTOR_CITIZEN_I: 50,
-		        POPULATION_CANTOR_SLAVE_I: 0,
+		        POPULATION_CANTOR_CITIZEN_F: 1.0,
 			    POPULATION_DONDORIAN_CITIZEN_OFCLASS_F: 0.5,
 		    },
 		},
@@ -96,9 +95,9 @@ TECHS: {
 		BOOST: {
             CIVIC_IMMIGRATION>ADD: 0.15,
             BEHAVIOUR_HAPPINESS>MUL: 1.1,
+            ROOM_LIBRARY_NORMAL>MUL: 1.1,
             CIVIC_KNOWLEDGE>ADD: 10,
-            CIVIC_OPINION>MUL: 1.1,
-            ROOM_MINE_ALL>MUL: 0.85,
+            ROOM_MINE_ALL>MUL: 0.9,
             ROOM_REFINER_ALL>MUL: 0.9,
             ROOM_FARM_ALL>MUL: 0.9,
 		},
@@ -115,7 +114,6 @@ TECHS: {
 		},
 		REQUIRES: {
 		    GREATERE: {
-		        POPULATION_CANTOR_SLAVE_I: 50,
 		        POPULATION_CANTOR_SLAVE_F: 1.0,
 			    POPULATION_HUMAN_CITIZEN_OFCLASS_F: 0.5,
 		    },
@@ -172,7 +170,7 @@ TECHS: {
             BATTLE_FORMATION_SKILL>MUL: 0.9,
             ROOM_BARRACKS_VANILLA>MUL: 0.9,
         },
-        ICON: 32->TECH_RACE->8,
+        ICON: 32->TECH_RACE_ARGONOSH->8,
 	},
 	ARGFO2: {    ** Leashed Abominations **
 		COSTS: {
@@ -207,9 +205,8 @@ TECHS: {
 		},
 		REQUIRES: {
 		    GREATERE: {
-		        POPULATION_ARGONOSH_CITIZEN_I: 50,
 			    POPULATION_HUMAN_CITIZEN_OFCLASS_F: 0.5,
-			    RELIGION_AMINION_F: 90,
+			    RELIGION_AMINION_F: 0.9,
 		    },
 		},
 		TARGET_RACE: ARGONOSH, HUMAN,
@@ -235,9 +232,8 @@ TECHS: {
 		},
 		REQUIRES: {
 		    GREATERE: {
-		        POPULATION_ARGONOSH_CITIZEN_I: 50,
 			    POPULATION_GARTHIMI_CITIZEN_OFCLASS_F: 0.5,
-			    RELIGION_SHMALOR_F: 90,
+			    RELIGION_SHMALOR_F: 0.9,
 		    },
 		},
 		TARGET_RACE: ARGONOSH, GARTHIMI,
