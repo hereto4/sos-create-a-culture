@@ -29,15 +29,15 @@ TECHS: {
 
     CANSY1: {
         NAME: "Return from Extinction",
-        DESC: "SYNERGY FOCUS | "."
+        DESC: "SYNERGY FOCUS | "We Dondorians have always defined ourselves by the quality and resilience of what we create. To find a living creation that has endured the passing of millennia, carved by divine hands, is a miracle of the highest order. 1234567"
 ---
-[*] ENABLES natural immigration for Cantor.
+[*] ENABLES normal immigration for Cantor.
 [!] REQUIRES a Haven Presence of Cantor, no Cantors enslaved, and a majority of Dondorian plebeians.
 [?] ONLY affects Cantor subjects.",
     },
     CANSY2: {
         NAME: "An Ancient Foe, Spirit Broken",
-        DESC: "SYNERGY FOCUS | "."
+        DESC: "SYNERGY FOCUS | "When the world was young, we humans dared to challenge the tyranny of divine rule. The Istarii gods feared our power, and in response forged towering giants to enforce their will  on Syx: the Cantor. While their masters cowered in the heavens, it was the Cantor's hammers that crushed our armies; their fists that broke our walls. Ten-thousand years later, we have found what remains of our ancient enemy: weak, lost creatures devoid of purpose. Let us give them purpose once more... to carry out our bidding in shackles and chains!"
 ---
 [!] REQUIRES a Haven Presence of Cantors, all Cantors enslaved, and a majority of Human plebeians.
 [?] ONLY affects Cantor subjects.",
