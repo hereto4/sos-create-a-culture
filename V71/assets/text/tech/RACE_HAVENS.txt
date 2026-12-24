@@ -75,7 +75,6 @@ TECHS: {
         NAME: "An Ancient Alliance",
         DESC: "SYNERGY FOCUS: HUMANS | "The ancient songs tell of an age where we, humankind, challenged the gods. Through unholy pact, we assaulted the heavens alongside the towering beasts of Aminion. Yet our benefactor was defeated, cast down, and chained within the deep places of the world. Ten-thousand years later, we humans remain: dark crusaders of a confined god. Do you hear Him calling to us, from deep below? Already Aminion sends us His charges, these far-fallen Argonosh, to carry on the forgotten cause. His voice is in our ear, His instructions clear. We must stoke again the fires of war."
 ---
-[*] ENABLES soldier Fear mechanic (demoralises nearby enemies).
 [!] REQUIRES a majority of Human plebeians AND devotion to Aminion.
 [?] ONLY affects Argonosh AND Human subjects.",
     },
