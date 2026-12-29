@@ -128,7 +128,7 @@ TECHS: {
             CLASS_SLAVE>MUL: 0.95,
             BATTLE_MORALE>MUL: 0.9,
 		},
-		ICON: 32->TECH_RACE_CANTOR->49,
+		ICON: 32->TECH_RACE_CANTOR->50,
 	},
 	
 **--Argonosh--------------------------------------------------------------------------**
@@ -246,7 +246,7 @@ TECHS: {
             ROOM_WORKSHOP_ALL>MUL: 0.95,
             RATES_HUNGER>MUL: 1.1,
 		},
-		ICON: 32->TECH_RACE_ARGONOSH->49,
+		ICON: 32->TECH_RACE_ARGONOSH->50,
 	},
 
 },
